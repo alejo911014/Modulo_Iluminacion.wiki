@@ -21,6 +21,6 @@ Módulo cuyo objetivo es proveer a los animales luz día (blanca) 12 horas y en 
 
 ## **Componentes del sistema**
 
-# LED CHIP
+### LED CHIP
 
-# Sensor de corriente
+### Sensor de corriente
