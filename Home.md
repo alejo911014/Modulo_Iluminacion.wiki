@@ -22,11 +22,11 @@ A continuación se presenta el modulo de iluminación automático compuesto prin
 
 Módulo cuyo objetivo es proveer a los animales luz día (blanca) 12 horas y en la noche un juego de colores en caso de luz externa y simular luz de luna en completa oscuridad para beneficiar el crecimiento de las plantas que tenga el acuario.
 
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/control.png)
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/16650873_10208738916645465_1831219804_o%20(1).jpg)
 
 ## **Diagrama de conexiones**
 
-
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/16930984_10208844814492845_254857211_o.jpg)
 ## **Componentes del sistema**
 
 ### LED CHIP
