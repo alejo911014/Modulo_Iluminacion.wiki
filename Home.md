@@ -1,9 +1,9 @@
 Welcome to the Modulo-iluminacion wiki!
 
 # **MODULO DE ILUMINACIÓN** 
-UNIVERSIDAD NACIONAL DE COLOMBIA
-Facultad de Ingeniería
-Electrónica Digital II
+*UNIVERSIDAD NACIONAL DE COLOMBIA*
+*Facultad de Ingeniería*
+*Electrónica Digital II*
 
 ## **Integrantes**
 Juan Pablo Romero Perez (jupromerope@unal.edu.co),
