@@ -30,7 +30,7 @@ Módulo cuyo objetivo es proveer a los animales luz día (blanca) 12 horas y en 
 
 ## **Diagrama de flujo**
 
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/16650873_10208738916645465_1831219804_o%20(1).jpg)
+
 
 ## **Diagrama de conexiones**
 
