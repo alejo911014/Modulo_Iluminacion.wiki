@@ -28,6 +28,8 @@ Módulo cuyo objetivo es proveer a los animales luz día (blanca) 12 horas y en 
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/16650873_10208738916645465_1831219804_o%20(1).jpg)
 
+## **Diagrama de flujo**
+
 ## **Diagrama de conexiones**
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/16930984_10208844814492845_254857211_o.jpg)
@@ -38,4 +40,3 @@ Módulo cuyo objetivo es proveer a los animales luz día (blanca) 12 horas y en 
 ### Sensor de corriente ACS712
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/modulo-acs712t.jpg)
-### Foto celda
