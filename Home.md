@@ -16,15 +16,17 @@ Arlin Lisette Ropero Infante(alroperoi@unal.edu.co).
 
 ## **Resumen**
 
-Uno de los aspectos mas fundamentales del cuidado de peces en ambientes caseros son sus ciclos de día y noche. Dichos ciclos son importantes para controlar el nivel de estrés y crecimiento de los peces. Si el pez es propenso a estresarse, su calidad de vida disminuye y sera propenso a enfermedades. De igual manera la luz afecta al crecimiento de las plantas y corales que ayudan a regular y limpiar el ambiente acuático de la pecera. 
+Uno de los aspectos fundamentales del cuidado de peces en ambientes caseros son el ciclo de día y noche. Dicho ciclo es importante para controlar el nivel de estrés y crecimiento de los peces. Si el pez es propenso a estresarse, su calidad de vida disminuye y sera propenso a enfermedades. De igual manera la luz afecta al crecimiento de las plantas y corales que ayudan a la oxigenación del agua y decoración del ambiente de la pecera. 
 
-A continuación se presenta el modulo de iluminación automático compuesto principalmente por Led's RGB, un sensor de corriente para regular su funcionamiento y una foto resistencia para conocer el estado de iluminación del ambiente al que se expone. Gracias a las especificaciones del usuario el sistema sera capaz de regular la intensidad de luz y cambiar la longitud de onda para cubrir las necesidades de las plantas desde su germinación y la iluminación adecuada para la vida de los peces. 
+El modulo de iluminación cuenta con luz blanca para las 12 horas de día que necesitan los peces, luz de luna y luces en distintos colores, que el usuario podrá elegir a gusto, y que se encenderan en la noche cuando haya luz en el ambiente, de tal forma que pueda disfrutar de su pecera sin interrumpir bruscamente el ciclo los peces. El modulo tambien le avisará el estado de las luces para que el pequeño ecosistema que hay en su pecera se mantega estable.
+
+El módulo se acomodará a cambios de acuerdo a su rutina. Podrá poner modo viaje, que dará a los peces las 12 horas de luz de día y se apagarán apenas s ecumpla dicho tiempo; y modo normal, con el que podrá disponer de todos los efectos de luz y que podrá cambiar a gusto o dejar la configuración recomendada.
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/acuario-azul.png)
 
 ## **Especificaciones**
 
-Módulo cuyo objetivo es proveer a los animales luz día (blanca) 12 horas y en la noche un juego de colores en caso de luz externa y simular luz de luna en completa oscuridad para beneficiar el crecimiento de las plantas que tenga el acuario.
+El modulo cuenta con luz blanca para el día que durará 12 horas, luz azul con baja intensidad para la noche simulando la luz de luna y un efecto de colores que se activará si en el ambiente en el que se encuentra la pecera hay luz; se dispondrá de 8 colores que el usuario podrá configurar, como son: Naranja, rojo, rosado, violeta, azul, celeste, verde, amarillo.
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/16650873_10208738916645465_1831219804_o%20(1).jpg)
 
