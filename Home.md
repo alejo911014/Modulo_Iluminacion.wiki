@@ -39,8 +39,8 @@ El modulo cuenta con luz blanca para el día que durará 12 horas, luz azul con 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/16930984_10208844814492845_254857211_o.jpg)
 ## **Componentes del sistema**
 
+
 ### LED CHIP 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/LED.png)
-### Sensor de corriente ACS712
 
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/modulo-acs712t.jpg)
+### Sensor de corriente 
