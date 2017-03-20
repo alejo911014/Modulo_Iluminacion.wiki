@@ -16,9 +16,9 @@ Arlin Lisette Ropero Infante(alroperoi@unal.edu.co).
 
 ## **Resumen**
 
-Uno de los aspectos mas fundamentales del cuidado de peces en ambientes caseros son sus ciclos de día y noche. Dichos ciclos son importantes para controlar el nivel de estrés y crecimiento de los peces. Si el pez es propenso a estresarse, su calidad de vida disminuye y sera propenso a enfermedades y desarrollo. De igual manera la luz afecta al crecimiento de las plantas y corales que ayudan a regular y limpiar el ambiente acuático de la pecera. 
+Uno de los aspectos mas fundamentales del cuidado de peces en ambientes caseros son sus ciclos de día y noche. Dichos ciclos son importantes para controlar el nivel de estrés y crecimiento de los peces. Si el pez es propenso a estresarse, su calidad de vida disminuye y sera propenso a enfermedades. De igual manera la luz afecta al crecimiento de las plantas y corales que ayudan a regular y limpiar el ambiente acuático de la pecera. 
 
-A continuación se presenta el modulo de iluminación automático compuesto principalmente por Led RGB, un sensor de corriente para regular su funcionamiento y una foto resistencia para conocer el estado de iluminación del ambiente al que se expone. Gracias a las especificaciones del usuario el sistema sera capaz de regular la intensidad de luz y cambiar la longitud de onda para cubrir las necesidades de las plantas desde su germinación y la iluminación adecuada para la vida de los peces. 
+A continuación se presenta el modulo de iluminación automático compuesto principalmente por Led's RGB, un sensor de corriente para regular su funcionamiento y una foto resistencia para conocer el estado de iluminación del ambiente al que se expone. Gracias a las especificaciones del usuario el sistema sera capaz de regular la intensidad de luz y cambiar la longitud de onda para cubrir las necesidades de las plantas desde su germinación y la iluminación adecuada para la vida de los peces. 
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/acuario-azul.png)
 
