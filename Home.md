@@ -40,6 +40,8 @@ Se conectará a la FPGA los LED's de luz blanca, una cinta de LED's RGB y un led
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/conexiones)
 _Diagrama de conexiones_
 
+## **Mapa de memoria**
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Mapa_memoria.PNG)
 ## **Componentes del sistema**
 
 ### Data LED de potencia  
