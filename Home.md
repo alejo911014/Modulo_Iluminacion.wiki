@@ -10,8 +10,10 @@ Welcome to the Modulo-iluminacion wiki!
 
 
 ## **Integrantes**
-Juan Pablo Romero Perez (jupromerope@unal.edu.co),
-Alejandro Avila Reina (alavilare@unal.edu.co),
+Juan Pablo Romero Perez (jupromerope@unal.edu.co)
+
+Alejandro Avila Reina (alavilare@unal.edu.co)
+
 Arlin Lisette Ropero Infante(alroperoi@unal.edu.co).
 
 ## **Resumen**
