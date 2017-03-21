@@ -42,7 +42,9 @@ _Diagrama de conexiones_
 
 ## **Componentes del sistema**
 
-### LED CHIP 
+### Data LED de potencia  
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/LED.png)
 
-### Sensor de corriente 
+### Sensor de corriente INA219
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/sensor%20de%20corriente.png)
+_Esquema simplificado del sensor_
