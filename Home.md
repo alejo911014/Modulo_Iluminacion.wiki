@@ -36,9 +36,9 @@ El modulo cuenta con luz blanca para el día que durará 12 horas, luz azul con 
 
 ## **Diagrama de conexiones**
 
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/16930984_10208844814492845_254857211_o.jpg)
-## **Componentes del sistema**
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/conexiones.jpg)
 
+## **Componentes del sistema**
 
 ### LED CHIP 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/LED.png)
