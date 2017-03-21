@@ -34,7 +34,7 @@ El modulo cuenta con luz blanca para el día que durará 12 horas, luz azul con 
 
 ## **Diagrama de flujo**
 
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/WhatsApp%20Image%202017-03-02%20at%2009.28.10%20(1).jpeg)
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Diagrama1.jpeg)
 
 ## **Conexiones**
 Se conectará a la FPGA los LED's de luz blanca, una cinta de LED's RGB y un led de baja potencia de luz azul. Además, una foto-celda y un sensor de corriente de referencia ADAFR-904 y utiliza I2C, utiliza el chip INA219 es un sensor de corriente y monitor de potencia con una interfaz compatible con I2C o SMBUS. El dispositivo supervisa tanto la caída de voltaje de la derivación como la tensión de alimentación del bus, con tiempos de conversión programables y filtrado. Un valor de calibración programable, lecturas de corriente en amperios. Un registro multiplicador adicional calcula la potencia en vatios; este sensor se usará para monitorear la corriente que usaran los LED's y así saber su estado.
@@ -44,6 +44,8 @@ _Diagrama de conexiones_
 
 ## **Mapa de memoria**
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Mapa_memoria.PNG)
+
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Mapamem.jpg)
 
 Como se puede ver en la figura se tienen las señales init, done y reset que son globales para todos los perifericos, por otra parte se tienen las señales que interactuan con el modulo i2c, las cuales primero pasan por el lm32. La señal i2c_out es una señal que nos va a permitir elegir cual de los registros del sensor se va a leer, el más usado será el de corriente, por otra parte la señal i2c_data es la lectura de la corriente que entrega el sensor la cual será procesada dentro del modulo. Por otra parte se tiene la matriz RGB la cual es la que se va a encargar de almacenar los datos de los efectos de colores que se quieren generar y por último la señal luz_data la cual va directamente a los led's de luz blanca o luz azul para la luz de día o la luz de luna.
 ## **Componentes del sistema**
