@@ -34,9 +34,11 @@ El modulo cuenta con luz blanca para el día que durará 12 horas, luz azul con 
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/WhatsApp%20Image%202017-03-02%20at%2009.28.10%20(1).jpeg)
 
-## **Diagrama de conexiones**
+## **Conexiones**
+Se conectará a la FPGA los LED's de luz blanca, una cinta de LED's RGB y un led de baja potencia de luz azul. Además, una foto-celda y un sensor de corriente de referencia ADAFR-904 y utiliza I2C, utiliza el chip INA219 es un sensor de corriente y monitor de potencia con una interfaz compatible con I2C o SMBUS. El dispositivo supervisa tanto la caída de voltaje de la derivación como la tensión de alimentación del bus, con tiempos de conversión programables y filtrado. Un valor de calibración programable, lecturas de corriente en amperios. Un registro multiplicador adicional calcula la potencia en vatios; este sensor se usará para monitorear la corriente que usaran los LED's y así saber su estado.
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/conexiones)
+_Diagrama de conexiones_
 
 ## **Componentes del sistema**
 
