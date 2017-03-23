@@ -22,7 +22,7 @@ Uno de los aspectos fundamentales del cuidado de peces en ambientes caseros son 
 
 El modulo de iluminación cuenta con luz blanca para las 12 horas de día que necesitan los peces, luz de luna y luces en distintos colores, que el usuario podrá elegir a gusto, y que se encenderan en la noche cuando haya luz en el ambiente, de tal forma que pueda disfrutar de su pecera sin interrumpir bruscamente el ciclo los peces. El modulo tambien le avisará el estado de las luces para que el pequeño ecosistema que hay en su pecera se mantega estable.
 
-El módulo se acomodará a cambios de acuerdo a su rutina. Podrá poner modo viaje, que dará a los peces las 12 horas de luz de día y se apagarán apenas s ecumpla dicho tiempo; y modo normal, con el que podrá disponer de todos los efectos de luz y que podrá cambiar a gusto o dejar la configuración recomendada.
+El módulo se acomodará a cambios de acuerdo a su rutina. Podrá poner modo viaje, que dará a los peces las 12 horas de luz de día y se apagarán apenas se cumpla dicho tiempo; también el modo normal, con el que podrá disponer de todos los efectos de luz y que podrá cambiar a gusto o dejar la configuración recomendada.
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/acuario-azul.png)
 
