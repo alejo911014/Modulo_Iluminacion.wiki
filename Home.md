@@ -26,17 +26,19 @@ El módulo se acomodará a cambios de acuerdo a su rutina. Podrá poner modo via
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/acuario-azul.png)
 
-## **Conexiones**
-Se conectará a la FPGA los LED's de luz blanca, una cinta de LED's RGB y un led de baja potencia de luz azul. Además, una foto-celda y un sensor de corriente de referencia ADAFR-904 y utiliza I2C, utiliza el chip INA219 es un sensor de corriente y monitor de potencia con una interfaz compatible con I2C o SMBUS. El dispositivo supervisa tanto la caída de voltaje de la derivación como la tensión de alimentación del bus, con tiempos de conversión programables y filtrado. Un valor de calibración programable, lecturas de corriente en amperios. Un registro multiplicador adicional calcula la potencia en vatios; este sensor se usará para monitorear la corriente que usaran los LED's y así saber su estado.
-
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/conexiones.png)
-_Diagrama de conexiones_
 
 ## **Especificaciones**
 
 El modulo cuenta con luz blanca para el día que durará 12 horas, luz azul con baja intensidad para la noche simulando la luz de luna y un efecto de colores que se activará si en el ambiente en el que se encuentra la pecera hay luz; se dispondrá de 8 colores que el usuario podrá configurar, como son: Naranja, rojo, rosado, violeta, azul, celeste, verde, amarillo.
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/16650873_10208738916645465_1831219804_o%20(1).jpg)
+
+## **Conexiones**
+Se conectará a la FPGA los LED's de luz blanca, una cinta de LED's RGB y un led de baja potencia de luz azul. Además, una foto-celda y un sensor de corriente de referencia ADAFR-904 y utiliza I2C, utiliza el chip INA219 es un sensor de corriente y monitor de potencia con una interfaz compatible con I2C o SMBUS. El dispositivo supervisa tanto la caída de voltaje de la derivación como la tensión de alimentación del bus, con tiempos de conversión programables y filtrado. Un valor de calibración programable, lecturas de corriente en amperios. Un registro multiplicador adicional calcula la potencia en vatios; este sensor se usará para monitorear la corriente que usaran los LED's y así saber su estado.
+
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/conexiones.png)
+_Diagrama de conexiones_
+
 
 ## **Diagrama de flujo**
 
