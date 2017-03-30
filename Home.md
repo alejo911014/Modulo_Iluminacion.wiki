@@ -46,7 +46,7 @@ _Diagrama de conexiones_
 
 
 ## ** Mapa de registro**
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Untitled%20Diagram.jpg)
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Untitled%20Diagram%20(1).jpg)
 
 ## **Mapa de memoria**
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Mapa_memoria.PNG)
