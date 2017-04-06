@@ -63,7 +63,7 @@ Como se puede ver en la figura se tienen las señales init, done y reset que son
 
 ## **Comunicación I2C **
 
-
+Iniciando por el micro controlador INA219 el cual requiere un puerto de dos pines para la fuente de alimentación, un puerto de dos pines para la comunicación I2C SDA y SCL.
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/signals%20i2c.png)
 
