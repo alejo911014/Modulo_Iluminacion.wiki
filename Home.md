@@ -51,7 +51,6 @@ _Diagrama de conexiones_
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Iluminacion_wishbone.jpg)
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/functions%20soc.png)
 
-https://github.com/alejo911014/Modulo_Iluminacion/blob/master/type%20struct.png
 
 ## **Mapa de memoria**
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Mapa_memoria.PNG)
