@@ -46,7 +46,12 @@ _Diagrama de conexiones_
 
 
 ## **Mapa de registro**
+
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/type%20struct.png)
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Iluminacion_wishbone.jpg)
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/functions%20soc.png)
+
+https://github.com/alejo911014/Modulo_Iluminacion/blob/master/type%20struct.png
 
 ## **Mapa de memoria**
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Mapa_memoria.PNG)
@@ -54,6 +59,16 @@ _Diagrama de conexiones_
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Mapamem.jpg)
 
 Como se puede ver en la figura se tienen las señales init, done y reset que son globales para todos los perifericos, por otra parte se tienen las señales que interactuan con el modulo i2c, las cuales primero pasan por el lm32. La señal i2c_out es una señal que nos va a permitir elegir cual de los registros del sensor se va a leer, el más usado será el de corriente, por otra parte la señal i2c_data es la lectura de la corriente que entrega el sensor la cual será procesada dentro del modulo. Por otra parte se tiene la matriz RGB la cual es la que se va a encargar de almacenar los datos de los efectos de colores que se quieren generar y por último la señal luz_data la cual va directamente a los led's de luz blanca o luz azul para la luz de día o la luz de luna.
+
+
+## **Comunicación I2C **
+
+
+
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/signals%20i2c.png)
+
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/i2c%20diagram.png)
+
 ## **Componentes del sistema**
 
 Es necesario tener en cuenta los componentes para la realización de este proyecto, principalmente se tienen en cuenta los LED's, como se menciono antes son necesarios LED's, tanto de luz blanca, azul y RGB. Otro componente importante es el sensor de corriente, mostrado a continuación, por otra parte es importante comentar que se usa la Matrix creator, tarjeta de la cual se usa la FPGA en la que se sintetiza el procesador LM-32.
