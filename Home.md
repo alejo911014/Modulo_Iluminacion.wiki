@@ -64,7 +64,7 @@ _Diagrama de conexiones_
 
 
 ## **Mapa de memoria**
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Mapa_memoria.PNG)
+
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Mapamem.jpg)
 
