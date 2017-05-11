@@ -73,8 +73,14 @@ Como se puede ver en la figura se tienen las señales init, done y reset que son
 # Avances
 ## Iluminación
 
+Se diseña el circuito para los LED's de potencia como se muestra en la figura a continuación, así podemos asegurar 1W en cada LED y se controlen a partir de la tensión emitida por la FPGA. 
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Circuito.png)
+
+Además del circuito de potencia, en la imagen se encuentra el circuito de comparación para determinar cuando hay luz exterior utilizando una fotocelda. 
+
+Para la cinta de LED's RGB se deja especificado en el codigo como alta impedancia y se alimenta con 5VDC la cinta y se coloca una resitencia en serie de 220/1W en serie con la fuente.
+
 ## **Comunicación I2C**
 
 Iniciando por el micro controlador INA219 el cual requiere un puerto de dos pines para la fuente de alimentación, un puerto de dos pines para la comunicación I2C SDA y SCL.
