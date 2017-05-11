@@ -81,6 +81,8 @@ Además del circuito de potencia, en la imagen se encuentra el circuito de compa
 
 Para la cinta de LED's RGB se deja especificado en el codigo como alta impedancia y se alimenta con 5VDC la cinta y se coloca una resitencia en serie de 220/1W en serie con la fuente.
 
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/WhatsApp%20Image%202017-05-10%20at%209.54.37%20PM.jpeg)
+
 ## **Comunicación I2C**
 
 Iniciando por el micro controlador INA219 el cual requiere un puerto de dos pines para la fuente de alimentación, un puerto de dos pines para la comunicación I2C SDA y SCL.
