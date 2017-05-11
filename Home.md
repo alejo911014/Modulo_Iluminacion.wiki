@@ -82,4 +82,5 @@ Iniciando por el micro controlador INA219 el cual requiere un puerto de dos pine
 ## **Simulaciones**
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Simulacion%201.png)
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Simulacion%202.png)
 
