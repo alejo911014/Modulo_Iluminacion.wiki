@@ -101,6 +101,15 @@ Iniciando por el micro controlador INA219 el cual requiere un puerto de dos pine
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/i2c%20diagram.png)
 
+## **Máquina de estados de los LED's RGB**
+![maquina.png](https://bitbucket.org/repo/dqbr58/images/1241400854-maquina.png)
+* READY: Estado de reposo y reinicio del módulo.
+* READ: Toma el dato enviado por la memoria y evalúa su valor para establecer un valor de timer para generar una señal con un ciclo util especifico.
+* H0, H1: Estados de señal en alto por el tiempo determinado anteriormente en timer, al terminar su proceso definen un nuevo valor de timer que será usado en el estado L1.
+* L1: Estados de señal en nivel bajo durante el tiempo determinado anteriormente en timer.
+* COUNT: Cuenta cuantos led's de la matrix se han recorrido y decide si se acaba el proceso o si es necesario repetir el los pasos anteriores, para lo que aumenta la dirección de la memoria en 4 .
+* RESET: Pone en espera la máquina de estados, al terminar envía una señal de done y pone en 0 el timer, address lo iguala a la dirección inicial que recibe el modulo según el movimiento que se realiza y pone la cuenta de leds en 0.
+
 ## **Simulaciones**
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Simulacion%201.png)
@@ -109,5 +118,5 @@ Iniciando por el micro controlador INA219 el cual requiere un puerto de dos pine
 ## **Código**
 El código que se ha desarrollado hasta el momento del proyecto puede ser consultado en el siguiente enlace:
 https://drive.google.com/drive/folders/0BwCGhSNo658PZkFmTi0zdm9Bdlk?usp=sharing
-![maquina.png](https://bitbucket.org/repo/dqbr58/images/1241400854-maquina.png)
+
 
