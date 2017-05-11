@@ -109,4 +109,5 @@ Iniciando por el micro controlador INA219 el cual requiere un puerto de dos pine
 ## **Código**
 El código que se ha desarrollado hasta el momento del proyecto puede ser consultado en el siguiente enlace:
 https://drive.google.com/drive/folders/0BwCGhSNo658PZkFmTi0zdm9Bdlk?usp=sharing
+![maquina.png](https://bitbucket.org/repo/dqbr58/images/1241400854-maquina.png)
 
