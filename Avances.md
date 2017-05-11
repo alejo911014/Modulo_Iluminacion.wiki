@@ -1,16 +1,16 @@
 ### Iluminación ###
 
-##Iluminación día/noche##
+## Iluminación día/noche
 
 
-##Efecto de colores##
+## Efecto de colores
 
 
-##Activación por luz exterior##
+## Activación por luz exterior
 
 
 ### Sensor de Corriente ###
 
-##I2C##
+## I2C
 
-##Alerta comunicaciones##
+## Alerta a comunicaciones
