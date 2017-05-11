@@ -104,7 +104,7 @@ Iniciando por el micro controlador INA219 el cual requiere un puerto de dos pine
 ## **Máquina de estados de los LED's RGB**
 ![maquina.png](https://bitbucket.org/repo/dqbr58/images/1241400854-maquina.png)
 * READY: Estado de reposo y reinicio del módulo.
-* READ: Toma el dato enviado por la memoria y evalúa su valor para establecer un valor de timer para generar una señal con un ciclo util especifico.
+* READ: Toma el color enviado por software y evalúa su valor para establecer un valor de timer para generar una señal con un ciclo util especifico.
 * H0, H1: Estados de señal en alto por el tiempo determinado anteriormente en timer, al terminar su proceso definen un nuevo valor de timer que será usado en el estado L1.
 * L1: Estados de señal en nivel bajo durante el tiempo determinado anteriormente en timer.
 * COUNT: Cuenta cuantos led's de la matrix se han recorrido y decide si se acaba el proceso o si es necesario repetir el los pasos anteriores, para lo que aumenta la dirección de la memoria en 4 .
