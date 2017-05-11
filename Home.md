@@ -33,6 +33,17 @@ El modulo cuenta con luz blanca para el día que durará 12 horas, luz azul con 
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/16650873_10208738916645465_1831219804_o%20(1).jpg)
 
+## Componentes del sistema
+
+Es necesario tener en cuenta los componentes para la realización de este proyecto, principalmente se tienen en cuenta los LED's, como se menciono antes son necesarios LED's, tanto de luz blanca, azul y RGB. Otro componente importante es el sensor de corriente, mostrado a continuación, por otra parte es importante comentar que se usa la Matrix creator, tarjeta de la cual se usa la FPGA en la que se sintetiza el procesador LM-32.
+
+### Data LED de potencia  
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/LED.png)
+
+### Sensor de corriente INA219
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/sensor%20de%20corriente.png)
+_Esquema simplificado del sensor_
+
 ## **Conexiones**
 Se conectará a la FPGA los LED's de luz blanca, una cinta de LED's RGB y un led de baja potencia de luz azul. Además, una foto-celda y un sensor de corriente de referencia ADAFR-904 y utiliza I2C, utiliza el chip INA219 es un sensor de corriente y monitor de potencia con una interfaz compatible con I2C o SMBUS. El dispositivo supervisa tanto la caída de voltaje de la derivación como la tensión de alimentación del bus, con tiempos de conversión programables y filtrado. Un valor de calibración programable, lecturas de corriente en amperios. Un registro multiplicador adicional calcula la potencia en vatios; este sensor se usará para monitorear la corriente que usaran los LED's y así saber su estado.
 
@@ -68,13 +79,3 @@ Iniciando por el micro controlador INA219 el cual requiere un puerto de dos pine
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/i2c%20diagram.png)
 
-## **Componentes del sistema**
-
-Es necesario tener en cuenta los componentes para la realización de este proyecto, principalmente se tienen en cuenta los LED's, como se menciono antes son necesarios LED's, tanto de luz blanca, azul y RGB. Otro componente importante es el sensor de corriente, mostrado a continuación, por otra parte es importante comentar que se usa la Matrix creator, tarjeta de la cual se usa la FPGA en la que se sintetiza el procesador LM-32.
-
-### Data LED de potencia  
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/LED.png)
-
-### Sensor de corriente INA219
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/sensor%20de%20corriente.png)
-_Esquema simplificado del sensor_
