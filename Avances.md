@@ -1,4 +1,4 @@
-### Iluminación ###
+# Iluminación 
 
 ## Iluminación día/noche
 
@@ -9,7 +9,7 @@
 ## Activación por luz exterior
 
 
-### Sensor de Corriente ###
+# Sensor de Corriente 
 
 ## I2C
 
