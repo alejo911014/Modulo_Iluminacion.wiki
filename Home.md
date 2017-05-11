@@ -84,9 +84,13 @@ Para la cinta de LED's RGB se deja especificado en el codigo como alta impedanci
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/WhatsApp%20Image%202017-05-10%20at%209.54.37%20PM.jpeg)
 
 Luego se implementará las PCB's de cada modulo de iluminación para los LED's de potencia la cinta y el comparador. 
+
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/LED_PCB.png)
+
 _PCB LED's de potencia_
+
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/fotocelda.png)
+
 _PCB comparador para la fotocelda_
 
 ## **Comunicación I2C**
