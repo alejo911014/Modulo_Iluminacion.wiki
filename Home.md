@@ -70,7 +70,11 @@ _Diagrama de conexiones_
 
 Como se puede ver en la figura se tienen las señales init, done y reset que son globales para todos los perifericos, por otra parte se tienen las señales que interactuan con el modulo i2c, las cuales primero pasan por el lm32. La señal i2c_out es una señal que nos va a permitir elegir cual de los registros del sensor se va a leer, el más usado será el de corriente, por otra parte la señal i2c_data es la lectura de la corriente que entrega el sensor la cual será procesada dentro del modulo. Por otra parte se tiene la matriz RGB la cual es la que se va a encargar de almacenar los datos de los efectos de colores que se quieren generar y por último la señal luz_data la cual va directamente a los led's de luz blanca o luz azul para la luz de día o la luz de luna.
 
+# Avances
+## Iluminación
 
+
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Circuito.png)
 ## **Comunicación I2C**
 
 Iniciando por el micro controlador INA219 el cual requiere un puerto de dos pines para la fuente de alimentación, un puerto de dos pines para la comunicación I2C SDA y SCL.
