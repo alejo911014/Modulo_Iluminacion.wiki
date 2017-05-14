@@ -82,6 +82,7 @@ Además del circuito de potencia, en la imagen se encuentra el circuito de compa
 Para la cinta de LED's RGB se deja especificado en el codigo como alta impedancia y se alimenta con 5VDC la cinta y se coloca una resitencia en serie de 220/1W en serie con la fuente.
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/WhatsApp%20Image%202017-05-10%20at%209.54.37%20PM.jpeg)
+[![Alt text](https://img.youtube.com/vi/VID/0.jpg)](https://drive.google.com/open?id=0B3sN1VfgQJtDaUprWExDVlVCQk0)
 
 Luego se implementará las PCB's de cada modulo de iluminación para los LED's de potencia la cinta y el comparador. 
 
