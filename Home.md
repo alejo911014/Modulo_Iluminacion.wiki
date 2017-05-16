@@ -111,7 +111,7 @@ Iniciando por el micro controlador INA219 el cual requiere un puerto de dos pine
 * READ: Toma el color enviado por software y evalúa su valor para establecer un valor de timer para generar una señal con un ciclo util especifico.
 * H0, H1: Estados de señal en alto por el tiempo determinado anteriormente en timer, al terminar su proceso definen un nuevo valor de timer que será usado en el estado L1.
 * L1: Estados de señal en nivel bajo durante el tiempo determinado anteriormente en timer.
-* COUNT: Cuenta cuantos led's de la matrix se han recorrido y decide si se acaba el proceso o si es necesario repetir el los pasos anteriores, para lo que aumenta la dirección de la memoria en 4 .
+* COUNT: Cuenta los led's que se han recorrido y decide si se acaba el proceso o si es necesario repetir el los pasos anteriores, para lo que aumenta la dirección de la memoria en 4 .
 * RESET: Pone en espera la máquina de estados, al terminar envía una señal de done y pone en 0 el timer, address lo iguala a la dirección inicial que recibe el modulo según el movimiento que se realiza y pone la cuenta de leds en 0.
 
 ## **Simulaciones**
