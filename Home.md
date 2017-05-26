@@ -111,6 +111,7 @@ El código que se ha desarrollado hasta el momento del proyecto puede ser consul
 https://drive.google.com/drive/folders/0BwCGhSNo658PZkFmTi0zdm9Bdlk?usp=sharing
 
 
+[Regresar al principal](https://bitbucket.org/lookingyou/autoquarium/wiki/Home)
 
 ***
 
