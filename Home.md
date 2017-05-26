@@ -18,29 +18,26 @@ Alejandro Avila Reina (alavilare@unal.edu.co)
 
 Arlin Lisette Ropero Infante(alroperoi@unal.edu.co).
 
-## **Resumen**
-
 Uno de los aspectos fundamentales del cuidado de peces en ambientes caseros son el ciclo de día y noche. Dicho ciclo es importante para controlar el nivel de estrés y crecimiento de los peces. Si el pez es propenso a estresarse, su calidad de vida disminuye y sera propenso a enfermedades. De igual manera la luz afecta al crecimiento de las plantas y corales que ayudan a la oxigenación del agua, reutilización de residuos y decoración de la pecera. 
 
 El modulo de iluminación cuenta con luz blanca para las 12 horas de día que necesitan los peces, luz de luna y luces en distintos colores, que el usuario podrá elegir a gusto, y que se encenderan en la noche cuando haya luz en el ambiente, de tal forma que pueda disfrutar de su pecera sin interrumpir bruscamente el ciclo los peces. El modulo tambien le avisará el estado de las luces para que el pequeño ecosistema que hay en su pecera se mantega estable.
 
 El módulo se acomodará a cambios de acuerdo a su rutina. Podrá poner modo viaje, que dará a los peces las 12 horas de luz de día y se apagarán apenas se cumpla dicho tiempo; también el modo normal, con el que podrá disponer de todos los efectos de luz y que podrá cambiar a gusto o dejar la configuración recomendada.
 
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/acuario-azul.png)
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/funcionamiento.png)
 
 
 ## **Especificaciones**
 
 El modulo cuenta con luz blanca para el día que durará 12 horas, luz azul con baja intensidad para la noche simulando la luz de luna y un efecto de colores que se activará si en el ambiente en el que se encuentra la pecera hay luz; se dispondrá de 8 colores que el usuario podrá configurar, como son: Naranja, rojo, rosado, violeta, azul, celeste, verde, amarillo.
 
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/16650873_10208738916645465_1831219804_o%20(1).jpg)
-
-## Componentes del sistema
+### Componentes del sistema
 
 Es necesario tener en cuenta los componentes para la realización de este proyecto, principalmente se tienen en cuenta los LED's, como se menciono antes son necesarios LED's, tanto de luz blanca, azul y RGB. Otro componente importante es el sensor de corriente, mostrado a continuación, por otra parte es importante comentar que se usa la Matrix creator, tarjeta de la cual se usa la FPGA en la que se sintetiza el procesador LM-32.
 
-### Data LED de potencia  
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/LED.png)
+![](http://www.distrikomp.com/wp-content/uploads/2015/09/led-potencia-600x5492-600x549.jpg) ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/tira-led.jpg)
+
+
 
 ### Sensor de corriente INA219
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/sensor%20de%20corriente.png)
