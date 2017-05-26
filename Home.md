@@ -29,31 +29,26 @@ El módulo se acomodará a cambios de acuerdo a su rutina. Podrá poner modo via
 
 ## **Especificaciones**
 
-El modulo cuenta con luz blanca para el día que durará 12 horas, luz azul con baja intensidad para la noche simulando la luz de luna y un efecto de colores que se activará si en el ambiente en el que se encuentra la pecera hay luz; se dispondrá de 8 colores que el usuario podrá configurar, como son: Naranja, rojo, rosado, violeta, azul, celeste, verde, amarillo.
+El modulo cuenta con luz blanca para el día que durará 12 horas, luz azul con baja intensidad para la noche simulando la luz de luna y un efecto de colores que se activará si en el ambiente en el que se encuentra la pecera hay luz; se dispondrá de 3 secuencias de colores que el usuario podrá elegir.
 
 ### Componentes del sistema
 
-Es necesario tener en cuenta los componentes para la realización de este proyecto, principalmente se tienen en cuenta los LED's, como se menciono antes son necesarios LED's, tanto de luz blanca, azul y RGB. Otro componente importante es el sensor de corriente, mostrado a continuación, por otra parte es importante comentar que se usa la Matrix creator, tarjeta de la cual se usa la FPGA en la que se sintetiza el procesador LM-32.
+Principalmente se tienen en cuenta los LED's, de luz blanca, azul y una tira de LED's RGB. Otro componente importante es el sensor de corriente, cuyo proposito es medir indirectamente el consumo de los LED's por otra parte es importante comentar que se usa la Matrix creator, tarjeta de la cual se usa la FPGA en la que se sintetiza el procesador LM-32.
 
-![](http://www.distrikomp.com/wp-content/uploads/2015/09/led-potencia-600x5492-600x549.jpg) ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/tira-led.jpg)
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/led-potencia.jpg) ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/tira-led.jpg)
 
+## **Conexiones**
+Se conecta a la FPGA los LED's de potencia de luz blanca y luz azul, una cinta de LED's RGB, una foto-celda y un sensor de corriente de referencia INA219 que es un sensor de corriente y monitor de potencia con una interfaz compatible con I2C o SMBUS. El dispositivo supervisa la tensión y corriente de alimentación, con tiempos de conversión programables y filtrado, posee además un valor de calibración programable, lecturas de corriente en miliamperios y tensión en voltios. Un registro multiplicador adicional calcula la potencia en vatios; este sensor se usará para monitorear la corriente que usaran los LED's y así saber su estado.
 
-
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/conexiones.png)
+_Diagrama de conexiones_
 ### Sensor de corriente INA219
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/sensor%20de%20corriente.png)
 _Esquema simplificado del sensor_
 
-## **Conexiones**
-Se conectará a la FPGA los LED's de luz blanca, una cinta de LED's RGB y un led de baja potencia de luz azul. Además, una foto-celda y un sensor de corriente de referencia ADAFR-904 y utiliza I2C, utiliza el chip INA219 es un sensor de corriente y monitor de potencia con una interfaz compatible con I2C o SMBUS. El dispositivo supervisa tanto la caída de voltaje de la derivación como la tensión de alimentación del bus, con tiempos de conversión programables y filtrado. Un valor de calibración programable, lecturas de corriente en amperios. Un registro multiplicador adicional calcula la potencia en vatios; este sensor se usará para monitorear la corriente que usaran los LED's y así saber su estado.
-
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/conexiones.png)
-_Diagrama de conexiones_
-
-
 ## **Diagrama de flujo**
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Diagrama1.jpeg)
-
 
 ## **Mapa de registro**
 
@@ -61,9 +56,7 @@ _Diagrama de conexiones_
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Iluminacion_wishbone.jpg)
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/functions%20soc.png)
 
-
 ## **Mapa de memoria**
-
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Mapamem.jpg)
 
@@ -72,7 +65,7 @@ Como se puede ver en la figura se tienen las señales init, done y reset que son
 # Avances
 ## Iluminación
 
-Se diseña el circuito para los LED's de potencia como se muestra en la figura a continuación, así podemos asegurar 1W en cada LED y se controlen a partir de la tensión emitida por la FPGA. 
+Se diseña el circuito para los LED's de potencia como se muestra en la figura a continuación, así podemos asegurar 1W en cada LED y controlarlos a partir de la tensión emitida por la FPGA. 
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Circuito.png)
 
