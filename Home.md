@@ -20,6 +20,8 @@ Arlin Lisette Ropero Infante(alroperoi@unal.edu.co).
 
 Uno de los aspectos fundamentales del cuidado de peces en ambientes caseros son el ciclo de día y noche. Dicho ciclo es importante para controlar el nivel de estrés y crecimiento de los peces. Si el pez es propenso a estresarse, su calidad de vida disminuye y sera propenso a enfermedades. De igual manera la luz afecta al crecimiento de las plantas y corales que ayudan a la oxigenación del agua, reutilización de residuos y decoración de la pecera. 
 
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/pecera.png)
+
 El modulo de iluminación cuenta con luz blanca para las 12 horas de día que necesitan los peces, luz de luna y luces en distintos colores, que el usuario podrá elegir a gusto, y que se encenderan en la noche cuando haya luz en el ambiente, de tal forma que pueda disfrutar de su pecera sin interrumpir bruscamente el ciclo los peces. El modulo tambien le avisará el estado de las luces para que el pequeño ecosistema que hay en su pecera se mantega estable.
 
 El módulo se acomodará a cambios de acuerdo a su rutina. Podrá poner modo viaje, que dará a los peces las 12 horas de luz de día y se apagarán apenas se cumpla dicho tiempo; también el modo normal, con el que podrá disponer de todos los efectos de luz y que podrá cambiar a gusto o dejar la configuración recomendada.
@@ -35,7 +37,7 @@ El modulo cuenta con luz blanca para el día que durará 12 horas, luz azul con 
 
 Principalmente se tienen en cuenta los LED's, de luz blanca, azul y una tira de LED's RGB. Otro componente importante es el sensor de corriente, cuyo proposito es medir indirectamente el consumo de los LED's por otra parte es importante comentar que se usa la Matrix creator, tarjeta de la cual se usa la FPGA en la que se sintetiza el procesador LM-32.
 
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/led-potencia.jpg) ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/tira-led.jpg)
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/led-potencia.jpg) ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/ina.jpeg)
 
 ## **Conexiones**
 Se conecta a la FPGA los LED's de potencia de luz blanca y luz azul, una cinta de LED's RGB, una foto-celda y un sensor de corriente de referencia INA219 que es un sensor de corriente y monitor de potencia con una interfaz compatible con I2C o SMBUS. El dispositivo supervisa la tensión y corriente de alimentación, con tiempos de conversión programables y filtrado, posee además un valor de calibración programable, lecturas de corriente en miliamperios y tensión en voltios. Un registro multiplicador adicional calcula la potencia en vatios; este sensor se usará para monitorear la corriente que usaran los LED's y así saber su estado.
@@ -79,13 +81,8 @@ https://drive.google.com/open?id=0B3sN1VfgQJtDaUprWExDVlVCQk0
 
 Luego se implementará las PCB's de cada modulo de iluminación para los LED's de potencia la cinta y el comparador. 
 
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/LED_PCB.png)
-
-_PCB LED's de potencia_
-
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/fotocelda.png)
-
-_PCB comparador para la fotocelda_
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/pcb.jpeg)
+_PCB modulo_
 
 ## **Comunicación I2C**
 
