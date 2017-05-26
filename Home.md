@@ -37,7 +37,7 @@ El modulo cuenta con luz blanca para el día que durará 12 horas, luz azul con 
 
 Principalmente se tienen en cuenta los LED's, de luz blanca, azul y una tira de LED's RGB. Otro componente importante es el sensor de corriente, cuyo proposito es medir indirectamente el consumo de los LED's por otra parte es importante comentar que se usa la Matrix creator, tarjeta de la cual se usa la FPGA en la que se sintetiza el procesador LM-32.
 
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/led-potencia.jpg) ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/ina.jpeg)
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/led-potencia.jpg)![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/tira-led.jpg) ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/ina.jpeg)
 
 ## **Conexiones**
 Se conecta a la FPGA los LED's de potencia de luz blanca y luz azul, una cinta de LED's RGB, una foto-celda y un sensor de corriente de referencia INA219 que es un sensor de corriente y monitor de potencia con una interfaz compatible con I2C o SMBUS. El dispositivo supervisa la tensión y corriente de alimentación, con tiempos de conversión programables y filtrado, posee además un valor de calibración programable, lecturas de corriente en miliamperios y tensión en voltios. Un registro multiplicador adicional calcula la potencia en vatios; este sensor se usará para monitorear la corriente que usaran los LED's y así saber su estado.
