@@ -1,4 +1,3 @@
-
 ***
 Welcome to the Modulo-iluminacion wiki!
 
@@ -55,7 +54,7 @@ _Esquema simplificado del sensor_
 ## **Mapa de registro**
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Modulo%202.png)
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Modulo%201.png)
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Iluminacion_wishbone.jpg)
 
 ##*Registros i2c*
 
@@ -63,7 +62,7 @@ _Esquema simplificado del sensor_
 
 ## **Mapa de memoria**
 
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Mapamem.jpg)
+![](https://github.com/alejo911014/Modulo_Iluminacion/raw/master/Modulo%201.png)
 
 *i2c*
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Modulo%204%20i2c.png)
@@ -122,3 +121,4 @@ https://drive.google.com/drive/folders/0BwCGhSNo658PZkFmTi0zdm9Bdlk?usp=sharing
 ***
 
 ***
+
