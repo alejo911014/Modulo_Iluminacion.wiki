@@ -87,9 +87,14 @@ Como se puede ver en la figura se tienen las señales init, done y reset que son
 
 ***
 ##  Pruebas y simuaciones  
+
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Simulacion%201.png)
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Simulacion%202.png)
+
 https://drive.google.com/open?id=0B3sN1VfgQJtDaUprWExDVlVCQk0
 ***
 ##  Codigo 
+
 El código que se ha desarrollado hasta el momento del proyecto puede ser consultado en el siguiente enlace:
 https://drive.google.com/drive/folders/0BwCGhSNo658PZkFmTi0zdm9Bdlk?usp=sharing
 ***
