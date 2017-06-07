@@ -15,11 +15,13 @@ Electrónica Digital II
 ##  Introducciòn
 Uno de los aspectos fundamentales del cuidado de peces en ambientes caseros son el ciclo de día y noche. Dicho ciclo es importante para controlar el nivel de estrés y crecimiento de los peces. Si el pez es propenso a estresarse, su calidad de vida disminuye y sera propenso a enfermedades. De igual manera la luz afecta al crecimiento de las plantas y corales que ayudan a la oxigenación del agua, reutilización de residuos y decoración de la pecera. 
 
+1. [[kjfskldjfds] : https://github.com/alejo911014/Modulo_Iluminacion/wiki#introducci%C3%B2n
 ***
 ##  Descripciòn del problema 
-FALTA
 
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/pecera.png)
+
+
+![Iluminaciòn](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/pecera.png)
 
 ***
 ##  Descrpciòn funcional 
