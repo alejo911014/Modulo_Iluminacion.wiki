@@ -54,7 +54,7 @@ El modulo de iluminación cuenta con luz blanca para las 12 horas de día que ne
 
 El módulo se acomodará a cambios de acuerdo a su rutina. Podrá poner modo viaje, que dará a los peces las 12 horas de luz de día y se apagarán apenas se cumpla dicho tiempo; también el modo normal, con el que podrá disponer de todos los efectos de luz y que podrá cambiar a gusto o dejar la configuración recomendada.
 
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/68780387-477b-4e98-908b-56d823073c70.jpg)
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/pecera1.jpeg)
 
 
 ###  Especificaciones  
