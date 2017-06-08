@@ -202,12 +202,14 @@ Como se puede ver en la figura se tienen las señales init, done y reset que son
 
 * Prueba simulando el circuito comparador(fotocelda)
 
-https://www.youtube.com/watch?v=rs5MiX6dMe4
+https://www.youtube.com/watch?v=rs5MiX6dMe4\
+
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/gif.gif)
 
 * Prueba de secuencia variable
 
-https://www.youtube.com/watch?v=hNjX1B3OhY8
+https://www.youtube.com/watch?v=hNjX1B3OhY8\
+
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/gif%20(1).gif)
 
 ***
