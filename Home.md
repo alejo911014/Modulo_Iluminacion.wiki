@@ -204,7 +204,7 @@ Como se puede ver en la figura se tienen las señales init, done y reset que son
 
 https://www.youtube.com/watch?v=rs5MiX6dMe4
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/video1%20prueba.png)
-![](https://j.gifs.com/O7rGRp.gif)
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/gif.gif)
 * Prueba de secuencia variable
 
 https://www.youtube.com/watch?v=hNjX1B3OhY8
