@@ -217,7 +217,7 @@ https://www.youtube.com/watch?v=hNjX1B3OhY8\
 
 El código que se ha desarrollado hasta el momento del proyecto puede ser consultado en el siguiente enlace:
 
-https://drive.google.com/drive/folders/0BwCGhSNo658PZkFmTi0zdm9Bdlk?usp=sharing
+https://drive.google.com/open?id=0BwCGhSNo658PT25kckNpZmdqUms
 
 
 
