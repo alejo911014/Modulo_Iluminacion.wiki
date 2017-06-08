@@ -105,27 +105,30 @@ Es importante comentar que se usa la Matrix creator, tarjeta de la cual se usa l
 
 ###  Control de luces   
 
+Para la cinta de LED's RGB se deja especificado en el código como alta impedancia y se alimenta con 5V DC la cinta y se coloca una resistencia en serie de 220/1W en serie con la fuente.
+
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/WhatsApp%20Image%202017-05-10%20at%209.54.37%20PM.jpeg)
 
 Se diseña el circuito para los LED's de potencia como se muestra en la figura a continuación, así podemos asegurar 1W en cada LED y controlarlos a partir de la tensión emitida por la FPGA.
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Circuito.png)
 
-Además del circuito de potencia, en la imagen se encuentra el circuito de comparación para determinar cuando hay luz exterior utilizando una fotocelda.
+Además del circuito de potencia, en la imagen se encuentra el circuito de comparación para determinar cuando hay luz exterior utilizando una fotocelda. Con el circuito comparador y de potencia se realiza el esquemático completo del modulo de iluminación. Donde podemos ver que esta comprendido por 5 partes vistas de izquierda a derecha. La tensión de alimentación, modulo de potencia de los leds azules, la entrada y salida proveniente de la fpga y salida DATA hacia la cinta de leds, el segundo modulo de potencia de leds blancos con sensor y el circuito comparador que acompañara la foto celda para el control de iluminación de la luz de día. 
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Esquematico.png)
 
-Para la cinta de LED's RGB se deja especificado en el codigo como alta impedancia y se alimenta con 5VDC la cinta y se coloca una resitencia en serie de 220/1W en serie con la fuente.
-
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/WhatsApp%20Image%202017-05-10%20at%209.54.37%20PM.jpeg)
-
-
+A continuación observamos una simulación del layout vista en la PBC indispensable para saber el tamaño que ocupara el circuito y gracias al software usado para el diseño se puede apreciar que el tamaño de la baquela fue de 12 cm cuadrados.
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/PBC.png)
+
+Finalmente se puede observar el circuito impreso junto a a sus componentes ya listos para funcionar. 
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/impreso.png)
 
 ###   Maquina de estados   
+
 ![maquina.png](https://bitbucket.org/repo/dqbr58/images/1241400854-maquina.png)
+
 * READY: Estado de reposo y reinicio del módulo.
 * READ: Toma el color enviado por software y evalúa su valor para establecer un valor de timer para generar una señal con un ciclo util especifico.
 * H0, H1: Estados de señal en alto por el tiempo determinado anteriormente en timer, al terminar su proceso definen un nuevo valor de timer que será usado en el estado L1.
@@ -136,10 +139,20 @@ Para la cinta de LED's RGB se deja especificado en el codigo como alta impedanci
 
 ###  Protocolo I2C  
 
+El I2C es un bus con múltiples maestros, lo que significa que se pueden conectar varios chips al mismo bus y que todos ellos pueden actuar como maestro, sólo con iniciar la transferencia de datos.
+ 
+_Funcionamiento del protocolo_
+
+La condición inicial, de bus libre, es cuando ambas señales están en estado lógico alto. En este estado cualquier dispositivo maestro puede ocuparlo, estableciendo la condición de inicio (start). Esta condición se presenta cuando un dispositivo maestro pone en estado bajo la línea de datos (SDA), pero dejando en alto la línea de reloj (SCL).
+
+El dispositivo maestro puede dejar libre el bus generando una condición de parada (o detención; stop en inglés).
+Si se desea seguir transmitiendo, el dispositivo maestro puede generar otra condición de inicio en lugar de una condición de parada. Esta nueva condición de inicio se denomina "inicio reiterado" y se puede emplear para direccionar un dispositivo esclavo diferente o para alterar el estado del bit de lectura/escritura.
 *
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/i2c%20sec.png)
 *
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/i2c%20lectura.png)
+
+El primer byte que se transmite luego de la condición de inicio contiene siete bits que componen la dirección del dispositivo que se desea seleccionar, y un octavo bit que corresponde a la operación que se quiere realizar con él (lectura o escritura). Si el dispositivo cuya dirección corresponde a la que se indica en los siete bits (A0-A6) está presente en el bus, éste contesta con un bit en bajo, ubicado inmediatamente luego del octavo bit que ha enviado el dispositivo maestro. Este bit de reconocimiento (ACK) en bajo le indica al dispositivo maestro que el esclavo reconoce la solicitud y está en condiciones de comunicarse. Aquí la comunicación se establece en firme y comienza el intercambio de información entre los dispositivos. Si el bit de lectura/escritura (R/W) fue puesto en esta comunicación a nivel lógico bajo (escritura), el dispositivo maestro envía datos al dispositivo esclavo. Esto se mantiene mientras continúe recibiendo señales de reconocimiento, y el contacto concluye cuando se hayan transmitido todos los datos.
 *
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/i2c%20diagram.png)
 
@@ -171,26 +184,34 @@ Como se puede ver en la figura se tienen las señales init, done y reset que son
 
 
 ###  Mapa de memoria  
+
 ![](https://github.com/alejo911014/Modulo_Iluminacion/raw/master/Modulo%201.png)
 
 ***
 ##  Pruebas y simuaciones  
 
+* Funcionamiento de la cinta de leds
+
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Simulacion%201.png)
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Simulacion%202.png)
 
-https://drive.google.com/open?id=0B3sN1VfgQJtDaUprWExDVlVCQk0
+* Prueba simulando el circuito comparador(fotocelda)
+
+https://www.youtube.com/watch?v=rs5MiX6dMe4
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/video1%20prueba.png)
+
+* Prueba de secuencia variable
+
+https://www.youtube.com/watch?v=hNjX1B3OhY8
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/video2%20prueba.png)
+
 ***
 ##  Codigo 
 
 El código que se ha desarrollado hasta el momento del proyecto puede ser consultado en el siguiente enlace:
 https://drive.google.com/drive/folders/0BwCGhSNo658PZkFmTi0zdm9Bdlk?usp=sharing
 
-https://www.youtube.com/watch?v=rs5MiX6dMe4
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/video1%20prueba.png)
 
-https://www.youtube.com/watch?v=hNjX1B3OhY8
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/video2%20prueba.png)
 
 ***
 [Regresar al principal](https://bitbucket.org/lookingyou/autoquarium/wiki/Home)
