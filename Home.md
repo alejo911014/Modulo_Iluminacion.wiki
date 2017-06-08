@@ -44,9 +44,13 @@ Uno de los aspectos fundamentales del cuidado de peces en ambientes caseros son 
 
 ***
 ##  Descripción funcional 
-El modulo de iluminación cuenta con luz blanca para las 12 horas de día que necesitan los peces, luz de luna y luces en distintos colores, que el usuario podrá elegir a gusto, y que se encenderan en la noche cuando haya luz en el ambiente, de tal forma que pueda disfrutar de su pecera sin interrumpir bruscamente el ciclo los peces. El modulo tambien le avisará el estado de las luces para que el pequeño ecosistema que hay en su pecera se mantega estable.\
-El módulo se acomodará a cambios de acuerdo a su rutina. Podrá poner modo viaje, que dará a los peces las 12 horas de luz de día y se apagarán apenas se cumpla dicho tiempo; también el modo normal, con el que podrá disponer de todos los efectos de luz y que podrá cambiar a gusto o dejar la configuración recomendada.
+El modulo de iluminación cuenta con luz blanca para las 12 horas de día que necesitan los peces, luz de luna y luces en distintos colores, que el usuario podrá elegir a gusto, y que se encenderan en la noche cuando haya luz en el ambiente, de tal forma que pueda disfrutar de su pecera sin interrumpir bruscamente el ciclo los peces. El modulo tambien le avisará el estado de las luces para que el pequeño ecosistema que hay en su pecera se mantega estable.
+
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/funcionamiento.png)
+
+El módulo se acomodará a cambios de acuerdo a su rutina. Podrá poner modo viaje, que dará a los peces las 12 horas de luz de día y se apagarán apenas se cumpla dicho tiempo; también el modo normal, con el que podrá disponer de todos los efectos de luz y que podrá cambiar a gusto o dejar la configuración recomendada.
+
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/68780387-477b-4e98-908b-56d823073c70.jpg)
 
 
 ###  Especificaciones  
@@ -62,11 +66,17 @@ Se conecta a la FPGA los LED's de potencia de luz blanca y luz azul, una cinta d
 
 Principalmente se tienen en cuenta los LED's, de luz blanca, azul y una tira de LED's RGB. Otro componente importante es el sensor de corriente, cuyo proposito es medir indirectamente el consumo de los LED's por otra parte es importante comentar que se usa la Matrix creator, tarjeta de la cual se usa la FPGA en la que se sintetiza el procesador LM-32.
 
+*LEDS
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/led-potencia.jpg)
+*Tira de leds
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/tira-led.jpg)
+*Sensor
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/ina.jpeg)
+*LEDS
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/ledsBA.png)
 
 ###  Control de luces   
+
 
 Se diseña el circuito para los LED's de potencia como se muestra en la figura a continuación, así podemos asegurar 1W en cada LED y controlarlos a partir de la tensión emitida por la FPGA.
 
@@ -74,9 +84,15 @@ Se diseña el circuito para los LED's de potencia como se muestra en la figura a
 
 Además del circuito de potencia, en la imagen se encuentra el circuito de comparación para determinar cuando hay luz exterior utilizando una fotocelda.
 
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Esquematico.png)
+
 Para la cinta de LED's RGB se deja especificado en el codigo como alta impedancia y se alimenta con 5VDC la cinta y se coloca una resitencia en serie de 220/1W en serie con la fuente.
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/WhatsApp%20Image%202017-05-10%20at%209.54.37%20PM.jpeg)
+
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/PBC.png)
+
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/impreso.png)
 
 ###   Maquina de estados   
 ![maquina.png](https://bitbucket.org/repo/dqbr58/images/1241400854-maquina.png)
@@ -89,11 +105,18 @@ Para la cinta de LED's RGB se deja especificado en el codigo como alta impedanci
 
 
 ###  Protocolo I2C  
-Iniciando por el micro controlador INA219 el cual requiere un puerto de dos pines para la fuente de alimentación, un puerto de dos pines para la comunicación I2C SDA y SCL.
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/signals%20i2c.png)
+
+*
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/i2c%20sec.png)
+*
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/i2c%20lectura.png)
+*
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/i2c%20diagram.png)
 
-###  Sensor de corriente INA219   
+###  Sensor de corriente INA219 
+
+Iniciando por el micro controlador INA219 el cual requiere un puerto de dos pines para la fuente de alimentación, un puerto de dos pines para la comunicación I2C SDA y SCL. 
+ 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/sensor%20de%20corriente.png)
 _Esquema simplificado del sensor_
 ***
