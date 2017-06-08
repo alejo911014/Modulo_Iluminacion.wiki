@@ -15,12 +15,24 @@ Electrónica Digital II
 ##  Introducciòn
 Uno de los aspectos fundamentales del cuidado de peces en ambientes caseros son el ciclo de día y noche. Dicho ciclo es importante para controlar el nivel de estrés y crecimiento de los peces. Si el pez es propenso a estresarse, su calidad de vida disminuye y sera propenso a enfermedades. De igual manera la luz afecta al crecimiento de las plantas y corales que ayudan a la oxigenación del agua, re utilización de residuos y decoración de la pecera. 
 
-- [1. Descripción del problema](https://github.com/alejo911014/Modulo_Iluminacion/wiki#descripci%C3%B2n-del-problema)\
-              [1.1 Especificaciones](https://github.com/alejo911014/Modulo_Iluminacion/wiki#especificaciones)
-- [2. Descripción funcional](https://github.com/alejo911014/Modulo_Iluminacion/wiki#descrpci%C3%B2n-funcional)
-- [3. Arquitectura del sistema](https://github.com/alejo911014/Modulo_Iluminacion/wiki#arquitectura-del-sistema)
-- [4. Prueba y simulaciòn](https://github.com/alejo911014/Modulo_Iluminacion/wiki#pruebas-y-simuaciones)
- -[5. Código](https://github.com/alejo911014/Modulo_Iluminacion/wiki#descripci%C3%B2n-del-problema)
+ [1. Descripción del problema](https://github.com/alejo911014/Modulo_Iluminacion/wiki#descripci%C3%B2n-del-problema)\
+
+[2. Descripción funcional](https://github.com/alejo911014/Modulo_Iluminacion/wiki#descrpci%C3%B2n-funcional)\
+[2.1 Especificaciones](https://github.com/alejo911014/Modulo_Iluminacion/wiki#especificaciones)\
+[2.2 Conexiones](https://github.com/alejo911014/Modulo_Iluminacion/wiki#conexiones)\
+[2.3 Componentes](https://github.com/alejo911014/Modulo_Iluminacion/wiki#componentes)\
+[2.4 Control de luces y colores](https://github.com/alejo911014/Modulo_Iluminacion/wiki#control-de-luces)\
+[2.5 Maquina de estados](https://github.com/alejo911014/Modulo_Iluminacion/wiki#maquina-de-estados)\
+[2.6 Protocolo I2C / Sensor de corriente](https://github.com/alejo911014/Modulo_Iluminacion/wiki#protocolo-i2c)\
+
+ [3. Arquitectura del sistema](https://github.com/alejo911014/Modulo_Iluminacion/wiki#arquitectura-del-sistema)\
+
+[3.1 Diagrama de flujo](https://github.com/alejo911014/Modulo_Iluminacion/wiki#diagrama-de-flujo)\
+[3.2 Mapas de Registro](https://github.com/alejo911014/Modulo_Iluminacion/wiki#mapas-de-registro)\
+[3.3 Mapa de memoria](https://github.com/alejo911014/Modulo_Iluminacion/wiki#mapa-de-memoria)\
+
+ [4. Prueba y simulaciòn](https://github.com/alejo911014/Modulo_Iluminacion/wiki#pruebas-y-simuaciones)\
+ [5. Código](https://github.com/alejo911014/Modulo_Iluminacion/wiki#descripci%C3%B2n-del-problema)\
 
 
 ***
