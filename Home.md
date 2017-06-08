@@ -23,16 +23,16 @@ Uno de los aspectos fundamentales del cuidado de peces en ambientes caseros son 
 [2.3 Componentes](https://github.com/alejo911014/Modulo_Iluminacion/wiki#componentes)\
 [2.4 Control de luces y colores](https://github.com/alejo911014/Modulo_Iluminacion/wiki#control-de-luces)\
 [2.5 Maquina de estados](https://github.com/alejo911014/Modulo_Iluminacion/wiki#maquina-de-estados)\
-[2.6 Protocolo I2C / Sensor de corriente](https://github.com/alejo911014/Modulo_Iluminacion/wiki#protocolo-i2c)\
+[2.6 Protocolo I2C / Sensor de corriente](https://github.com/alejo911014/Modulo_Iluminacion/wiki#protocolo-i2c)
 
- [3. Arquitectura del sistema](https://github.com/alejo911014/Modulo_Iluminacion/wiki#arquitectura-del-sistema)\
+ [3. Arquitectura del sistema](https://github.com/alejo911014/Modulo_Iluminacion/wiki#arquitectura-del-sistema)
 
 [3.1 Diagrama de flujo](https://github.com/alejo911014/Modulo_Iluminacion/wiki#diagrama-de-flujo)\
 [3.2 Mapas de Registro](https://github.com/alejo911014/Modulo_Iluminacion/wiki#mapas-de-registro)\
-[3.3 Mapa de memoria](https://github.com/alejo911014/Modulo_Iluminacion/wiki#mapa-de-memoria)\
+[3.3 Mapa de memoria](https://github.com/alejo911014/Modulo_Iluminacion/wiki#mapa-de-memoria)
 
  [4. Prueba y simulaciòn](https://github.com/alejo911014/Modulo_Iluminacion/wiki#pruebas-y-simuaciones)\
- [5. Código](https://github.com/alejo911014/Modulo_Iluminacion/wiki#descripci%C3%B2n-del-problema)\
+ [5. Código](https://github.com/alejo911014/Modulo_Iluminacion/wiki#descripci%C3%B2n-del-problema)
 
 
 ***
