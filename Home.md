@@ -126,6 +126,8 @@ Finalmente se puede observar el circuito impreso junto a a sus componentes ya li
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/impreso.png)
 
 ###   Maquina de estados   
+ 
+El siguiente diagrama muestra el proceso de la cinta de leds para mostrar color sobre sus 14 leds. 
 
 ![maquina.png](https://bitbucket.org/repo/dqbr58/images/1241400854-maquina.png)
 
@@ -152,8 +154,10 @@ Si se desea seguir transmitiendo, el dispositivo maestro puede generar otra cond
 *
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/i2c%20lectura.png)
 
-El primer byte que se transmite luego de la condición de inicio contiene siete bits que componen la dirección del dispositivo que se desea seleccionar, y un octavo bit que corresponde a la operación que se quiere realizar con él (lectura o escritura). Si el dispositivo cuya dirección corresponde a la que se indica en los siete bits (A0-A6) está presente en el bus, éste contesta con un bit en bajo, ubicado inmediatamente luego del octavo bit que ha enviado el dispositivo maestro. Este bit de reconocimiento (ACK) en bajo le indica al dispositivo maestro que el esclavo reconoce la solicitud y está en condiciones de comunicarse. Aquí la comunicación se establece en firme y comienza el intercambio de información entre los dispositivos. Si el bit de lectura/escritura (R/W) fue puesto en esta comunicación a nivel lógico bajo (escritura), el dispositivo maestro envía datos al dispositivo esclavo. Esto se mantiene mientras continúe recibiendo señales de reconocimiento, y el contacto concluye cuando se hayan transmitido todos los datos.
-*
+El primer byte que se transmite luego de la condición de inicio contiene siete bits que componen la dirección del dispositivo que se desea seleccionar, y un octavo bit que corresponde a la operación que se quiere realizar con él (lectura o escritura). Si el dispositivo cuya dirección corresponde a la que se indica en los siete bits (A0-A6) está presente en el bus, éste contesta con un bit en bajo, ubicado inmediatamente luego del octavo bit que ha enviado el dispositivo maestro. 
+
+Este bit de reconocimiento (ACK) en bajo le indica al dispositivo maestro que el esclavo reconoce la solicitud y está en condiciones de comunicarse. Aquí la comunicación se establece en firme y comienza el intercambio de información entre los dispositivos. Si el bit de lectura/escritura (R/W) fue puesto en esta comunicación a nivel lógico bajo (escritura), el dispositivo maestro envía datos al dispositivo esclavo. Esto se mantiene mientras continúe recibiendo señales de reconocimiento, y el contacto concluye cuando se hayan transmitido todos los datos.
+
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/i2c%20diagram.png)
 
 ###  Sensor de corriente INA219 
@@ -185,10 +189,11 @@ Como se puede ver en la figura se tienen las señales init, done y reset que son
 
 ###  Mapa de memoria  
 
+
 ![](https://github.com/alejo911014/Modulo_Iluminacion/raw/master/Modulo%201.png)
 
 ***
-##  Pruebas y simuaciones  
+##  Pruebas y simulaciones  
 
 * Funcionamiento de la cinta de leds
 
