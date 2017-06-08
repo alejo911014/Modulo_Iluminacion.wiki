@@ -32,7 +32,7 @@ Uno de los aspectos fundamentales del cuidado de peces en ambientes caseros son 
 [3.3 Mapa de memoria](https://github.com/alejo911014/Modulo_Iluminacion/wiki#mapa-de-memoria)
 
  [4. Prueba y simulaciòn](https://github.com/alejo911014/Modulo_Iluminacion/wiki#pruebas-y-simuaciones)\
- [5. Código](https://github.com/alejo911014/Modulo_Iluminacion/wiki#descripci%C3%B2n-del-problema)
+ [5. Código](https://github.com/alejo911014/Modulo_Iluminacion/wiki#codigo)
 
 
 ***
