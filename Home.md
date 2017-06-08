@@ -212,6 +212,14 @@ https://www.youtube.com/watch?v=hNjX1B3OhY8\
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/gif%20(1).gif)
 
+* Probando todos los Leds
+
+Se simulara la oscuridad obstruyendo la salida de la fotocelda con un dedo observando el encendido de los leds blancos y azules. 
+
+https://www.youtube.com/watch?v=SWnSNEiLtGY
+
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/gif%20(2).gif)
+
 ***
 ##  Codigo 
 
