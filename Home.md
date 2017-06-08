@@ -17,6 +17,7 @@ Electrónica Digital II
 
 ***
 ##  Introducciòn
+
 Uno de los aspectos fundamentales del cuidado de peces en ambientes caseros son el ciclo de día y noche. Dicho ciclo es importante para controlar el nivel de estrés y crecimiento de los peces. Si el pez es propenso a estresarse, su calidad de vida disminuye y sera propenso a enfermedades. De igual manera la luz afecta al crecimiento de las plantas y corales que ayudan a la oxigenación del agua, re utilización de residuos y decoración de la pecera. 
 
  [1. Descripción del problema](https://github.com/alejo911014/Modulo_Iluminacion/wiki#descripci%C3%B2n-del-problema)
@@ -42,13 +43,18 @@ Uno de los aspectos fundamentales del cuidado de peces en ambientes caseros son 
 ***
 ##  Descripción del problema 
 
+Por naturaleza los peces tienen la capacidad de sobrevivir a los ambientes en los que habitan siempre, debido al equilibrio que la naturaleza y ellos se brindan mutuamente, siempre y cuando estos no hayan sido alterados o contaminados por agentes externos. Pero al momento de querer adquirir estos seres acuáticos como mascotas se debe tener un cuidado muy especial para su supervivencia y desarrollo. En este caso hacemos énfasis en el cuidado y control de luz que regularmente necesitan los peces fuera de su habitad.  
 
+El principal problema que abordamos y al cual buscamos solución es suplir la carencia de tiempo que los usuarios tienen al momento de cuidar a tan delicados seres como son los peces en cuanto a control de iluminación. Los usuarios dueños de peceras suelen retirarse a lugares lejanos, olvidar apagar o encender las luces de los acuarios alterando los ciclos alimentarios de los peces y de desarrollo de las plantas. 
+
+Nuestro sistema de iluminación ayudara a los usuarios, a los peces y a las plantas a permanecer en un constante ciclo de iluminación que permitirá a los animales orientarse y alimentarse en sus horarios regulares, a las plantas a su correcto crecimiento todo esto gracias a la posibilidad de poder configurar los tiempos de encendido, apagado y cambio de color. 
 
 ![Iluminaciòn](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/pecera.png)
 
 ***
 ##  Descripción funcional 
-El modulo de iluminación cuenta con luz blanca para las 12 horas de día que necesitan los peces, luz de luna y luces en distintos colores, que el usuario podrá elegir a gusto, y que se encenderan en la noche cuando haya luz en el ambiente, de tal forma que pueda disfrutar de su pecera sin interrumpir bruscamente el ciclo los peces. El modulo tambien le avisará el estado de las luces para que el pequeño ecosistema que hay en su pecera se mantega estable.
+
+El modulo de iluminación estará ubicado en la parte superior y central de la pecera para que pueda iluminar el estanque mientras la intensidad disminuye con la profundidad del agua. El sistema cuenta con luz blanca para las 12 horas de día que necesitan los peces, luz de luna y luces en distintos colores, que el usuario podrá elegir a gusto, y que se encenderán en la noche cuando haya luz en el ambiente, de tal forma que pueda disfrutar de su pecera sin interrumpir bruscamente el ciclo los peces. El modulo también le avisará el estado de las luces para que el pequeño ecosistema que hay en su pecera se mantega estable.
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/funcionamiento.png)
 
@@ -58,7 +64,8 @@ El módulo se acomodará a cambios de acuerdo a su rutina. Podrá poner modo via
 
 
 ###  Especificaciones  
-El modulo cuenta con luz blanca para el día que durará 12 horas, luz azul con baja intensidad para la noche simulando la luz de luna y un efecto de colores que se activará si en el ambiente en el que se encuentra la pecera hay luz; se dispondrá de 3 secuencias de colores que el usuario podrá elegir.
+
+El modulo cuenta con luz blanca para el día que durará 12 horas, luz azul con baja intensidad para la noche simulando la luz de luna por un breve periodo de tiempo y un efecto de colores que se activará si en el ambiente en el que se encuentra la pecera hay luz; se dispondrá de varias secuencias de colores que podrán ser seleccionadas por el usuario.
 
 ###  Conexiones  
 
@@ -68,16 +75,33 @@ Se conecta a la FPGA los LED's de potencia de luz blanca y luz azul, una cinta d
 
 ###  Componentes 
 
-Principalmente se tienen en cuenta los LED's, de luz blanca, azul y una tira de LED's RGB. Otro componente importante es el sensor de corriente, cuyo proposito es medir indirectamente el consumo de los LED's por otra parte es importante comentar que se usa la Matrix creator, tarjeta de la cual se usa la FPGA en la que se sintetiza el procesador LM-32.
 
-*LEDS
+* 1 Amplificador operacional cuádruple de propósito general LM324
+
+* 1 LDR fotoresistencia
+
+* 10 LEDs de potencia 1W (7 blancos y 3 azules)
+
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/led-potencia.jpg)
+
 *Tira de leds
+
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/tira-led.jpg)
-*Sensor
+
+*Sensor INA219 Adafruit
+
+Cuyo propósito es medir indirectamente el consumo de los LED's.
+
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/ina.jpeg)
-*LEDS
+
+*Cintas de leds soldadas y permeabilizadas
+
+Como propósito general de iluminación los LEDS fueron soldados en paralelo, yendo junto a la tira de leds.
+
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/ledsBA.png)
+
+Es importante comentar que se usa la Matrix creator, tarjeta de la cual se usa la FPGA en la que se sintetiza el procesador LM-32.
+
 
 ###  Control de luces   
 
@@ -93,6 +117,8 @@ Además del circuito de potencia, en la imagen se encuentra el circuito de compa
 Para la cinta de LED's RGB se deja especificado en el codigo como alta impedancia y se alimenta con 5VDC la cinta y se coloca una resitencia en serie de 220/1W en serie con la fuente.
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/WhatsApp%20Image%202017-05-10%20at%209.54.37%20PM.jpeg)
+
+
 
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/PBC.png)
 
