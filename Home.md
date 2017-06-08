@@ -160,11 +160,11 @@ https://drive.google.com/open?id=0B3sN1VfgQJtDaUprWExDVlVCQk0
 El código que se ha desarrollado hasta el momento del proyecto puede ser consultado en el siguiente enlace:
 https://drive.google.com/drive/folders/0BwCGhSNo658PZkFmTi0zdm9Bdlk?usp=sharing
 
+https://www.youtube.com/watch?v=rs5MiX6dMe4
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/video1%20prueba.png)
 
-![https://www.youtube.com/watch?v=rs5MiX6dMe4](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/video1%20prueba.png)
-
-
-![https://www.youtube.com/watch?v=hNjX1B3OhY8](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/video2%20prueba.png)
+https://www.youtube.com/watch?v=hNjX1B3OhY8
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/video2%20prueba.png)
 
 ***
 [Regresar al principal](https://bitbucket.org/lookingyou/autoquarium/wiki/Home)
