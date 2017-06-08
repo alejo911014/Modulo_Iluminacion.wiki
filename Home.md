@@ -44,15 +44,18 @@ Uno de los aspectos fundamentales del cuidado de peces en ambientes caseros son 
 
 ***
 ##  Descripción funcional 
-El modulo de iluminación cuenta con luz blanca para las 12 horas de día que necesitan los peces, luz de luna y luces en distintos colores, que el usuario podrá elegir a gusto, y que se encenderan en la noche cuando haya luz en el ambiente, de tal forma que pueda disfrutar de su pecera sin interrumpir bruscamente el ciclo los peces. El modulo tambien le avisará el estado de las luces para que el pequeño ecosistema que hay en su pecera se mantega estable.
+El modulo de iluminación cuenta con luz blanca para las 12 horas de día que necesitan los peces, luz de luna y luces en distintos colores, que el usuario podrá elegir a gusto, y que se encenderan en la noche cuando haya luz en el ambiente, de tal forma que pueda disfrutar de su pecera sin interrumpir bruscamente el ciclo los peces. El modulo tambien le avisará el estado de las luces para que el pequeño ecosistema que hay en su pecera se mantega estable.\
 El módulo se acomodará a cambios de acuerdo a su rutina. Podrá poner modo viaje, que dará a los peces las 12 horas de luz de día y se apagarán apenas se cumpla dicho tiempo; también el modo normal, con el que podrá disponer de todos los efectos de luz y que podrá cambiar a gusto o dejar la configuración recomendada.
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/funcionamiento.png)
 
 
 ###  Especificaciones  
 El modulo cuenta con luz blanca para el día que durará 12 horas, luz azul con baja intensidad para la noche simulando la luz de luna y un efecto de colores que se activará si en el ambiente en el que se encuentra la pecera hay luz; se dispondrá de 3 secuencias de colores que el usuario podrá elegir.
+
 ###  Conexiones  
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/conexiones.png)\\
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/conexiones.png)\
+
+
 Se conecta a la FPGA los LED's de potencia de luz blanca y luz azul, una cinta de LED's RGB, una foto-celda y un sensor de corriente de referencia INA219 que es un sensor de corriente y monitor de potencia con una interfaz compatible con I2C o SMBUS. El dispositivo supervisa la tensión y corriente de alimentación, con tiempos de conversión programables y filtrado, posee además un valor de calibración programable, lecturas de corriente en miliamperios y tensión en voltios. Un registro multiplicador adicional calcula la potencia en vatios; este sensor se usará para monitorear la corriente que usaran los LED's y así saber su estado.
 
 ###  Componentes 
@@ -65,10 +68,14 @@ Principalmente se tienen en cuenta los LED's, de luz blanca, azul y una tira de 
 
 ###  Control de luces   
 
-Se diseña el circuito para los LED's de potencia como se muestra en la figura a continuación, así podemos asegurar 1W en cada LED y controlarlos a partir de la tensión emitida por la FPGA. 
+Se diseña el circuito para los LED's de potencia como se muestra en la figura a continuación, así podemos asegurar 1W en cada LED y controlarlos a partir de la tensión emitida por la FPGA.\
+
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Circuito.png)
-Además del circuito de potencia, en la imagen se encuentra el circuito de comparación para determinar cuando hay luz exterior utilizando una fotocelda. 
+
+Además del circuito de potencia, en la imagen se encuentra el circuito de comparación para determinar cuando hay luz exterior utilizando una fotocelda.\
+
 Para la cinta de LED's RGB se deja especificado en el codigo como alta impedancia y se alimenta con 5VDC la cinta y se coloca una resitencia en serie de 220/1W en serie con la fuente.
+
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/WhatsApp%20Image%202017-05-10%20at%209.54.37%20PM.jpeg)
 
 ###   Maquina de estados   
@@ -98,10 +105,10 @@ _Esquema simplificado del sensor_
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Modulo%202.png)
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Iluminacion_wishbone.jpg)
 
-_i2c_
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Modulo%203%20i2c.png)
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Modulo%204%20i2c.png)
-Como se puede ver en la figura se tienen las señales init, done y reset que son globales para todos los perifericos, por otra parte se tienen las señales que interactuan con el modulo i2c, las cuales primero pasan por el lm32. La señal i2c_out es una señal que nos va a permitir elegir cual de los registros del sensor se va a leer, el más usado será el de corriente, por otra parte la señal i2c_data es la lectura de la corriente que entrega el sensor la cual será procesada dentro del modulo. Por otra parte se tiene la matriz RGB la cual es la que se va a encargar de almacenar los datos de los efectos de colores que se quieren generar y por último la señal luz_data la cual va directamente a los led's de luz blanca o luz azul para la luz de día o la luz de luna.
+
+\Como se puede ver en la figura se tienen las señales init, done y reset que son globales para todos los perifericos, por otra parte se tienen las señales que interactuan con el modulo i2c, las cuales primero pasan por el lm32. La señal i2c_out es una señal que nos va a permitir elegir cual de los registros del sensor se va a leer, el más usado será el de corriente, por otra parte la señal i2c_data es la lectura de la corriente que entrega el sensor la cual será procesada dentro del modulo. Por otra parte se tiene la matriz RGB la cual es la que se va a encargar de almacenar los datos de los efectos de colores que se quieren generar y por último la señal luz_data la cual va directamente a los led's de luz blanca o luz azul para la luz de día o la luz de luna.
 
 ###  Mapa de memoria  
 ![](https://github.com/alejo911014/Modulo_Iluminacion/raw/master/Modulo%201.png)
