@@ -1,9 +1,13 @@
 [Regresar al principal](https://bitbucket.org/lookingyou/autoquarium/wiki/Home)
 ***
-# MODULO DE ILUMINACIÓN 
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Logo.png)
+
 UNIVERSIDAD NACIONAL DE COLOMBIA
+
 Facultad de Ingeniería
+
 Electrónica Digital II
+
 
 ***
 ##  Integrantes 
