@@ -159,8 +159,6 @@ https://drive.google.com/open?id=0B3sN1VfgQJtDaUprWExDVlVCQk0
 
 El código que se ha desarrollado hasta el momento del proyecto puede ser consultado en el siguiente enlace:
 https://drive.google.com/drive/folders/0BwCGhSNo658PZkFmTi0zdm9Bdlk?usp=sharing
-***
-##  Referencias
 
 
 ***
