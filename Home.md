@@ -62,7 +62,7 @@ El modulo cuenta con luz blanca para el día que durará 12 horas, luz azul con 
 
 ###  Conexiones  
 
-
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/conexiones.png)
 
 Se conecta a la FPGA los LED's de potencia de luz blanca y luz azul, una cinta de LED's RGB, una foto-celda y un sensor de corriente de referencia INA219 que es un sensor de corriente y monitor de potencia con una interfaz compatible con I2C o SMBUS. El dispositivo supervisa la tensión y corriente de alimentación, con tiempos de conversión programables y filtrado, posee además un valor de calibración programable, lecturas de corriente en miliamperios y tensión en voltios. Un registro multiplicador adicional calcula la potencia en vatios; este sensor se usará para monitorear la corriente que usaran los LED's y así saber su estado.
 
