@@ -203,17 +203,18 @@ Como se puede ver en la figura se tienen las señales init, done y reset que son
 * Prueba simulando el circuito comparador(fotocelda)
 
 https://www.youtube.com/watch?v=rs5MiX6dMe4
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/video1%20prueba.png)
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/gif.gif)
+
 * Prueba de secuencia variable
 
 https://www.youtube.com/watch?v=hNjX1B3OhY8
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/video2%20prueba.png)
+![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/gif%20(1).gif)
 
 ***
 ##  Codigo 
 
 El código que se ha desarrollado hasta el momento del proyecto puede ser consultado en el siguiente enlace:
+
 https://drive.google.com/drive/folders/0BwCGhSNo658PZkFmTi0zdm9Bdlk?usp=sharing
 
 
