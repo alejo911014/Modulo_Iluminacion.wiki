@@ -16,16 +16,27 @@ Electrónica Digital II
 Uno de los aspectos fundamentales del cuidado de peces en ambientes caseros son el ciclo de día y noche. Dicho ciclo es importante para controlar el nivel de estrés y crecimiento de los peces. Si el pez es propenso a estresarse, su calidad de vida disminuye y sera propenso a enfermedades. De igual manera la luz afecta al crecimiento de las plantas y corales que ayudan a la oxigenación del agua, reutilización de residuos y decoración de la pecera. 
 
 [1. Descripción del problema](https://github.com/alejo911014/Modulo_Iluminacion/wiki#descripci%C3%B2n-del-problema)
+[1.1 Especificaciones](https://github.com/alejo911014/Modulo_Iluminacion/wiki#especificaciones)
+
+
+[2. Descripción funcional](https://github.com/alejo911014/Modulo_Iluminacion/wiki#descrpci%C3%B2n-funcional)
+
+[3. Arquitectura del sistema](https://github.com/alejo911014/Modulo_Iluminacion/wiki#arquitectura-del-sistema)
+
+[4. Prueba y simulaciòn](https://github.com/alejo911014/Modulo_Iluminacion/wiki#pruebas-y-simuaciones)
+
+[5. Código](https://github.com/alejo911014/Modulo_Iluminacion/wiki#descripci%C3%B2n-del-problema)
+
 
 ***
-##  Descripciòn del problema 
+##  Descripción del problema 
 
 
 
 ![Iluminaciòn](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/pecera.png)
 
 ***
-##  Descrpciòn funcional 
+##  Descripción funcional 
 El modulo de iluminación cuenta con luz blanca para las 12 horas de día que necesitan los peces, luz de luna y luces en distintos colores, que el usuario podrá elegir a gusto, y que se encenderan en la noche cuando haya luz en el ambiente, de tal forma que pueda disfrutar de su pecera sin interrumpir bruscamente el ciclo los peces. El modulo tambien le avisará el estado de las luces para que el pequeño ecosistema que hay en su pecera se mantega estable.
 El módulo se acomodará a cambios de acuerdo a su rutina. Podrá poner modo viaje, que dará a los peces las 12 horas de luz de día y se apagarán apenas se cumpla dicho tiempo; también el modo normal, con el que podrá disponer de todos los efectos de luz y que podrá cambiar a gusto o dejar la configuración recomendada.
 ![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/funcionamiento.png)
