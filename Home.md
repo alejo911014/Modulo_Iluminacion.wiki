@@ -1,6 +1,6 @@
 [Regresar al principal](https://bitbucket.org/lookingyou/autoquarium/wiki/Home)
 ***
-![](https://github.com/alejo911014/Modulo_Iluminacion/blob/master/Logo.png)
+
 
 UNIVERSIDAD NACIONAL DE COLOMBIA
 
